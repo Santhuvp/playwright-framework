@@ -7,8 +7,8 @@ const customer : Customer = {firstname:'SAM',lastname:'RAM',postalcode:'32390'};
 test('user can complete checkout and see the order confirmation',async({inventoryPage,cartPage,checkoutPage})=>
 {
 
+  await inventoryPage.goto();
   await expect(inventoryPage.title).toHaveText('Products');
-  
   await inventoryPage.addToCart('Sauce Labs Backpack');
   await inventoryPage.openCart();
   await cartPage.checkout();

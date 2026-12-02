@@ -10,11 +10,17 @@ export class InventoryPage
     constructor(page:Page)
     {
         this.page =page;
-        this.title = page.locator('span.title');
+        this.title = page.locator("span.title");
         this.cartBadge = page.getByTestId('shopping-cart-badge');
         
 
     }
+
+    
+    async goto(): Promise<void> 
+    {
+  await this.page.goto('/inventory.html');
+}
 
     productCard(productName:string) : Locator {
         return this.page.getByTestId('inventory-item').filter({hasText : productName});
