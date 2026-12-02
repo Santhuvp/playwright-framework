@@ -14,7 +14,7 @@ test('Checkout flow - Successful order placement', async ({ page }) => {
   await expect(page.getByTestId('shopping-cart-badge')).toHaveText('1');
    await page.locator('[data-test="shopping-cart-link"]').click();
   await expect(page).toHaveURL('/cart.html');
-   await expect(page.getByTestId('inventory-item-name')).toHaveText('Sauce Labs Backpack');   
+   await expect(page.getByTestId('inventory-item-name')).toHaveText(['Sauce Labs Backpack']);   
   await page.locator('[data-test="checkout"]').click();
   await expect(page).toHaveURL('/checkout-step-one.html');
   await page.locator('[data-test="firstName"]').fill(customer.firstName);
