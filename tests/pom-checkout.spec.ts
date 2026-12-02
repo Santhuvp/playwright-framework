@@ -4,11 +4,9 @@ import {Customer} from '../pages/checkoutpage.ts';
 const customer : Customer = {firstname:'SAM',lastname:'RAM',postalcode:'32390'};
 
 
-test('user can complete checkout and see the order confirmation',async({loginPage,inventoryPage,cartPage,checkoutPage})=>
+test('user can complete checkout and see the order confirmation',async({inventoryPage,cartPage,checkoutPage})=>
 {
 
-  await loginPage.goto();
-  await loginPage.login('standard_user','secret_sauce');
   await expect(inventoryPage.title).toHaveText('Products');
   
   await inventoryPage.addToCart('Sauce Labs Backpack');
