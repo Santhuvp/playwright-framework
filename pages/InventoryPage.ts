@@ -10,7 +10,7 @@ export class InventoryPage
     constructor(page:Page)
     {
         this.page =page;
-        this.title = page.getByTestId('title');
+        this.title = page.locator('span.title');
         this.cartBadge = page.getByTestId('shopping-cart-badge');
         
 
