@@ -1,5 +1,5 @@
 import {test,expect} from '../fixtures/fixtures.ts';
-import {Customer} from '../pages/checkoutpage.ts';
+import {Customer} from '../pages/CheckoutPage.ts';
 
 const customer : Customer = {firstname:'SAM',lastname:'RAM',postalcode:'32390'};
 
