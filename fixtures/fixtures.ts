@@ -1,5 +1,5 @@
 import { test as base } from '@playwright/test';
-import { LoginPage } from '../pages/loginpage'; 
+import { LoginPage } from '../pages/LoginPage'; 
 import { CartPage } from '../pages/cartpage';
 import { InventoryPage } from '../pages/inventorypage';
 import { CheckoutPage } from '../pages/checkoutpage';
