@@ -46,5 +46,5 @@ await expect(page.getByTestId('inventory-item-name')).toHaveText('Sauce Labs Fle
    //Verifying that the removed product is not displayed in the cart page
    await expect(page.getByTestId('inventory-item-name')).not.toHaveText('Sauce Labs Backpack');
 
-
+//
 });
