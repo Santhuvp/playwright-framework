@@ -1,8 +1,8 @@
 import { test as base } from '@playwright/test';
 import { LoginPage } from '../pages/LoginPage'; 
-import { CartPage } from '../pages/cartpage';
-import { InventoryPage } from '../pages/inventorypage';
-import { CheckoutPage } from '../pages/checkoutpage';
+import { CartPage } from '../pages/CartPage';
+import { InventoryPage } from '../pages/InventoryPage';
+import { CheckoutPage } from '../pages/CheckoutPage';
 type MyFixtures = {
     loginPage : LoginPage;
     cartPage : CartPage;
